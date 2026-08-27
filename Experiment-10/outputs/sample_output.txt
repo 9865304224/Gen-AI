@@ -1,0 +1,18 @@
+================================================================================
+CS4V48 - GENAI & LLM LABORATORY
+EXPERIMENT 10: FINE-TUNING A PRE-TRAINED LANGUAGE MODEL FOR A DOMAIN-SPECIFIC APPLICATION
+STUDENT: Jagarnath Mali (24CS0345)
+INSTITUTION: Chennai Institute of Technology (Autonomous)
+================================================================================
+
+[SAMPLE INPUT]
+IMDB movie review dataset (2000 training samples, 500 test samples), 2 epochs fine-tuning
+
+[SAMPLE OUTPUT]
+Epoch 1/2 - loss: 0.41 - accuracy: 0.83
+Epoch 2/2 - loss: 0.24 - accuracy: 0.89
+Evaluation metrics: {'eval_loss': 0.28, 'eval_accuracy': 0.887}
+
+[RESULT]
+The pre-trained DistilBERT model was successfully fine-tuned on a domain-specific sentiment-classification dataset, improving task-specific accuracy through transfer learning.
+================================================================================

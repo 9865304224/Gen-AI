@@ -1,0 +1,21 @@
+================================================================================
+CS4V48 - GENAI & LLM LABORATORY
+EXPERIMENT 04: TEXT SUMMARIZATION AND QUESTION-ANSWERING SYSTEM USING LARGE LANGUAGE MODELS
+STUDENT: Jagarnath Mali (24CS0345)
+INSTITUTION: Chennai Institute of Technology (Autonomous)
+================================================================================
+
+[SAMPLE INPUT]
+Article about Generative AI and LLMs (see code) + Question: 'What are Large Language Models trained on?'
+
+[SAMPLE OUTPUT]
+Summary:
+Generative AI models produce new content such as text, images, audio and video.
+Large Language Models are trained on massive text corpora and perform many NLP tasks.
+
+Question: What are Large Language Models trained on?
+Answer: massive text corpora | Confidence: 0.87
+
+[RESULT]
+A text summarization system using BART and a question-answering system using DistilBERT-SQuAD were successfully developed and tested on sample text.
+================================================================================

@@ -1,0 +1,17 @@
+================================================================================
+CS4V48 - GENAI & LLM LABORATORY
+EXPERIMENT 08: IMAGE GENERATION APPLICATION USING DIFFUSION MODELS
+STUDENT: Jagarnath Mali (24CS0345)
+INSTITUTION: Chennai Institute of Technology (Autonomous)
+================================================================================
+
+[SAMPLE INPUT]
+prompt = "A futuristic city skyline at sunset, digital art, highly detailed"
+
+[SAMPLE OUTPUT]
+Image generated and saved as generated_city.png
+(A 512x512 PNG image showing a futuristic city skyline with warm sunset lighting is produced and saved to disk.)
+
+[RESULT]
+An image generation application using the Stable Diffusion diffusion model was successfully implemented, generating a realistic image from a given text prompt.
+================================================================================

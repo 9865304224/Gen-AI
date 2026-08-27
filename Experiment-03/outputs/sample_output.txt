@@ -1,0 +1,18 @@
+================================================================================
+CS4V48 - GENAI & LLM LABORATORY
+EXPERIMENT 03: CONVERSATIONAL AI CHATBOT USING TRANSFORMER-BASED LANGUAGE MODELS
+STUDENT: Jagarnath Mali (24CS0345)
+INSTITUTION: Chennai Institute of Technology (Autonomous)
+================================================================================
+
+[SAMPLE INPUT]
+>> User: Hi, how are you? 
+>> User: What can you help me with?
+
+[SAMPLE OUTPUT]
+Bot: I'm doing great, thanks for asking! How about you?
+Bot: I can chat with you about almost anything - just ask away!
+
+[RESULT]
+A multi-turn conversational chatbot was successfully built using the transformer-based DialoGPT model, capable of retaining dialogue context across turns.
+================================================================================

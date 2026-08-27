@@ -1,0 +1,18 @@
+================================================================================
+CS4V48 - GENAI & LLM LABORATORY
+EXPERIMENT 12: DEPLOYMENT AND EVALUATION OF A GENERATIVE AI APPLICATION USING CLOUD-BASED APIs AND AI FRAMEWORKS
+STUDENT: Jagarnath Mali (24CS0345)
+INSTITUTION: Chennai Institute of Technology (Autonomous)
+================================================================================
+
+[SAMPLE INPUT]
+Long article text submitted via the Gradio web interface + one generated/reference summary pair for evaluation
+
+[SAMPLE OUTPUT]
+Running on local URL: http://127.0.0.1:7860
+Running on public URL: https://xxxxx.gradio.live
+ROUGE Evaluation Scores: {'rouge1': 0.78, 'rouge2': 0.55, 'rougeL': 0.74, 'rougeLsum': 0.74}
+
+[RESULT]
+A Generative AI text-summarization application was successfully deployed as a cloud-accessible web app using Gradio, and its output quality was evaluated using ROUGE metrics.
+================================================================================

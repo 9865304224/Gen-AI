@@ -1,0 +1,43 @@
+# CS4V48 – GenAI & LLM Laboratory Dependencies
+# Student: Jagarnath Mali (24CS0345)
+# Chennai Institute of Technology (Autonomous)
+
+# Core Deep Learning & NLP Foundations
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.24.0
+sentence-transformers>=2.2.2
+datasets>=2.14.6
+scikit-learn>=1.3.0
+numpy>=1.24.3
+
+# Vector Database (Experiment 06)
+faiss-cpu>=1.7.4
+
+# Diffusion & Generative Vision Models (Experiment 08, 11)
+diffusers>=0.24.0
+
+# Multimodal & Vision Utilities (Experiment 09, 11)
+Pillow>=9.5.0
+requests>=2.31.0
+
+# Audio & Text-to-Speech (Experiment 11)
+gTTS>=2.4.0
+
+# Deployment & Evaluation (Experiment 12)
+gradio>=4.12.0
+evaluate>=0.4.1
+rouge_score>=0.1.2
+
+# Interactive Notebook Environment
+jupyter>=1.0.0
+ipywidgets>=8.1.0
+
+# Optional / Cloud APIs (Experiment 02, 07)
+openai>=1.3.0
+
+# NOTE ON GPU ACCELERATION:
+# For hardware acceleration on NVIDIA GPUs (recommended for Experiments 8, 10, 11),
+# install CUDA-enabled PyTorch matching your CUDA version from:
+# https://pytorch.org/get-started/locally/
+# e.g., pip install torch --index-url https://download.pytorch.org/whl/cu121

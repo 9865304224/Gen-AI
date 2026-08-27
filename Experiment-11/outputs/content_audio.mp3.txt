@@ -1,0 +1,6 @@
+[Audio Output Evidence Note]
+File: content_audio.mp3
+Language: English ('en')
+Generated via: Google Text-to-Speech (gTTS)
+Transcript:
+"Renewable energy sources like solar and wind reduce carbon emissions, lower energy costs over time, and help create a sustainable future for generations to come."

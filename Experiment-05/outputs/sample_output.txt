@@ -1,0 +1,26 @@
+================================================================================
+CS4V48 - GENAI & LLM LABORATORY
+EXPERIMENT 05: SENTIMENT ANALYSIS AND DOCUMENT CLASSIFICATION USING FOUNDATION MODELS
+STUDENT: Jagarnath Mali (24CS0345)
+INSTITUTION: Chennai Institute of Technology (Autonomous)
+================================================================================
+
+[SAMPLE INPUT]
+Two product reviews (sentiment) + one news sentence with candidate labels [Politics, Economy, Sports, Technology]
+
+[SAMPLE OUTPUT]
+Review: The new smartphone has an amazing camera and battery life!
+ -> POSITIVE (0.999)
+
+Review: The delivery was late and the packaging was damaged.
+ -> NEGATIVE (0.998)
+
+Document: The central bank raised interest rates to control rising inflation.
+Economy: 0.94
+Politics: 0.04
+Technology: 0.01
+Sports: 0.01
+
+[RESULT]
+Sentiment analysis and zero-shot document classification were successfully performed using pre-trained foundation models, correctly identifying sentiment polarity and document category.
+================================================================================

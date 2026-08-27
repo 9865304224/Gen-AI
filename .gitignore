@@ -1,0 +1,51 @@
+# Python Bytecode and Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Environment Variables & Secrets
+.env
+.env.local
+
+# Jupyter Notebook Checkpoints & Cache
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Model Weights, Checkpoints & Outputs (Large Binary Files)
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+results/
+fine_tuned_distilbert_imdb/
+cache/
+.cache/
+huggingface/
+
+# Logs and Diagnostics
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS Specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Note: Lab manual output evidence in outputs/ is explicitly tracked
+!**/outputs/*.txt
+!**/outputs/*.png
+!**/outputs/*.jpg
+!**/outputs/*.jpeg
